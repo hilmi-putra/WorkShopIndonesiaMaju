@@ -17,7 +17,7 @@ class AdminSeeder extends Seeder
     public function run(): void
     {
         User::firstOrCreate(
-            ['email' => 'superadmin@workshopindonesiamaju.co.id'],
+            ['email' => 'superadmin@workshopindonesiamaju.com'],
             [
                 'name' => 'Workshop Indonesia Maju',
                 'password' => 'passwordhilmi',

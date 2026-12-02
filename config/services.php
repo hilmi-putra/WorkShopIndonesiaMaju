@@ -42,6 +42,6 @@ return [
     ],
 
     'whatsapp' => [
-        'number' => env('WHATSAPP_ADMIN_NUMBER', '6285724693474'),
+        'number' => env('WHATSAPP_ADMIN_NUMBER', '6281313082425'),
     ],
 ];

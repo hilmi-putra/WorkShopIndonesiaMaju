@@ -27,7 +27,7 @@
             <td>
                 <strong>PENGIRIM</strong><br>
                 Workshop Indonesia Maju<br>
-                WA: {{ config('services.whatsapp.number', '6285724693474') }}
+                WA: {{ \App\Services\WhatsAppCheckoutService::displayNumber() }}
             </td>
             <td>
                 <strong>PENERIMA</strong><br>

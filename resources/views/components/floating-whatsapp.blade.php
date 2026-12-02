@@ -1,5 +1,5 @@
 @php
-    $waNumber = preg_replace('/[^0-9]/', '', (string) config('services.whatsapp.number', '6285724693474'));
+    $waNumber = \App\Services\WhatsAppCheckoutService::adminNumber();
     $waHref = 'https://wa.me/' . $waNumber . '?text=' . rawurlencode('Halo Admin Workshop Indonesia Maju, saya ingin bertanya tentang buku / layanan penerbitan.');
 @endphp
 

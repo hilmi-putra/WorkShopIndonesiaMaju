@@ -80,7 +80,7 @@ class CartAndWhatsAppCheckoutTest extends TestCase
 
     public function test_guest_checkout_via_whatsapp_creates_order_with_server_total_and_does_not_deduct_stock(): void
     {
-        config()->set('services.whatsapp.number', '6285724693474');
+        $this->assertSame('6281313082425', config('services.whatsapp.number'));
 
         $book = $this->createBook(price: 85000, stock: 10);
         app(CartService::class)->addItem($book->id, 2);
@@ -111,13 +111,13 @@ class CartAndWhatsAppCheckoutTest extends TestCase
 
         // Redirects to wa.me with encoded code & total
         $redirectTarget = $component->effects['redirect'] ?? '';
-        $this->assertStringStartsWith('https://wa.me/6285724693474?text=', $redirectTarget);
+        $this->assertStringStartsWith('https://wa.me/6281313082425?text=', $redirectTarget);
         $this->assertStringContainsString($order->code, rawurldecode($redirectTarget));
     }
 
     public function test_direct_buy_via_whatsapp_on_book_detail_works_for_logged_in_user(): void
     {
-        config()->set('services.whatsapp.number', '6285724693474');
+        config()->set('services.whatsapp.number', '081313082425');
 
         $user = User::factory()->create([
             'role' => UserRole::User,
@@ -139,6 +139,6 @@ class CartAndWhatsAppCheckoutTest extends TestCase
         $this->assertSame(5, $book->fresh()->stock);
 
         $redirectTarget = $component->effects['redirect'] ?? '';
-        $this->assertStringStartsWith('https://wa.me/6285724693474?text=', $redirectTarget);
+        $this->assertStringStartsWith('https://wa.me/6281313082425?text=', $redirectTarget);
     }
 }

@@ -32,9 +32,29 @@
                     <p class="text-sm leading-relaxed text-[#636778]">
                         Penerbit anggota IKAPI yang dipercaya penulis di seluruh nusantara. Menerbitkan berbagai genre mulai dari Fiksi, Novel, hingga Buku Ajar dan Jurnal Ilmiah.
                     </p>
-                    <div class="border-t border-[#C9CEDF] pt-3 flex flex-wrap gap-x-6 gap-y-2 text-xs">
-                        <span class="uppercase tracking-[0.15em] font-bold text-[#636778]">WhatsApp Admin &amp; Redaksi</span>
-                        <span class="font-bold text-[#2B3288]">{{ config('services.whatsapp.number', '6285724693474') }}</span>
+                    <div class="border-t border-b border-[#C9CEDF] divide-y divide-[#C9CEDF] text-xs">
+                        <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+                            <span class="sm:col-span-3 uppercase tracking-[0.15em] font-bold text-[#636778]">Alamat</span>
+                            <span class="sm:col-span-9 text-[#111218] leading-relaxed">
+                                Taman Cileunyi Blok C No. 14, RT 09 RW 22, Desa Cileunyi Kulon, Kecamatan Cileunyi, Kabupaten Bandung, Jawa Barat 40621
+                            </span>
+                        </div>
+                        <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+                            <span class="sm:col-span-3 uppercase tracking-[0.15em] font-bold text-[#636778]">Email</span>
+                            <a href="mailto:workshopindonesiamaju@gmail.com"
+                               class="sm:col-span-9 font-bold text-[#2B3288] hover:underline break-all">
+                                workshopindonesiamaju@gmail.com
+                            </a>
+                        </div>
+                        <div class="py-3 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+                            <span class="sm:col-span-3 uppercase tracking-[0.15em] font-bold text-[#636778]">No. WA</span>
+                            <a href="https://wa.me/{{ \App\Services\WhatsAppCheckoutService::adminNumber() }}"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="sm:col-span-9 font-bold text-[#2B3288] hover:underline">
+                                {{ \App\Services\WhatsAppCheckoutService::displayNumber() }}
+                            </a>
+                        </div>
                     </div>
                 </div>
 

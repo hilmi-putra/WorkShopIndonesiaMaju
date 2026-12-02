@@ -4,7 +4,7 @@
 
 @section('dashboard_content')
 @php
-    $waAdmin = preg_replace('/[^0-9]/', '', (string) config('services.whatsapp.number', '6285724693474'));
+    $waAdmin = \App\Services\WhatsAppCheckoutService::adminNumber();
     $contactWaUrl = 'https://wa.me/' . $waAdmin . '?text=' . rawurlencode("Halo Admin Workshop Indonesia Maju, saya ingin menanyakan pesanan dengan kode {$order->display_code}.");
 @endphp
 

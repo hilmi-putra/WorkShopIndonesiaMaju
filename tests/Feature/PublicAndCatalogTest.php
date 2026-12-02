@@ -41,7 +41,13 @@ class PublicAndCatalogTest extends TestCase
             'publish_date' => now(),
         ]);
 
-        $this->get(route('home'))->assertOk()->assertSee('Workshop Indonesia Maju');
+        $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('Workshop Indonesia Maju')
+            ->assertSee('Taman Cileunyi Blok C No. 14, RT 09 RW 22, Desa Cileunyi Kulon, Kecamatan Cileunyi, Kabupaten Bandung, Jawa Barat 40621')
+            ->assertSee('workshopindonesiamaju@gmail.com')
+            ->assertSee('081313082425')
+            ->assertSee('https://wa.me/6281313082425');
         $this->get(route('bookstore.index'))->assertOk();
         $this->get(route('bookstore.show', $book->slug))->assertOk()->assertSee($book->title);
         $this->get(route('blog.index'))->assertOk()->assertSee($post->title);

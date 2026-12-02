@@ -152,14 +152,35 @@ class WhatsAppCheckoutService
         return $order;
     }
 
+    public static function adminNumber(): string
+    {
+        $raw = config('services.whatsapp.number') ?: '6281313082425';
+        $number = preg_replace('/[^0-9]/', '', (string) $raw);
+        if ($number === '') {
+            $number = '6281313082425';
+        }
+        if (str_starts_with($number, '0')) {
+            return '62' . substr($number, 1);
+        }
+
+        return $number;
+    }
+
+    public static function displayNumber(): string
+    {
+        $number = static::adminNumber();
+        if (str_starts_with($number, '62')) {
+            return '0' . substr($number, 2);
+        }
+
+        return $number;
+    }
+
     public function buildWhatsAppUrl(Order $order): string
     {
         $order->loadMissing('items.book');
 
-        $adminNumber = preg_replace('/[^0-9]/', '', (string) config('services.whatsapp.number', '6285724693474'));
-        if (str_starts_with($adminNumber, '0')) {
-            $adminNumber = '62' . substr($adminNumber, 1);
-        }
+        $adminNumber = static::adminNumber();
 
         $lines = [
             "Halo Admin Workshop Indonesia Maju, saya ingin memesan buku:",

@@ -29,7 +29,7 @@
             <td>
                 <strong>Diterbitkan oleh:</strong><br>
                 Workshop Indonesia Maju<br>
-                WhatsApp: {{ config('services.whatsapp.number', '6285724693474') }}<br>
+                WhatsApp: {{ \App\Services\WhatsAppCheckoutService::displayNumber() }}<br>
                 admin@workshopindonesiamaju.co.id
             </td>
             <td>
