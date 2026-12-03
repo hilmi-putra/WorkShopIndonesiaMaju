@@ -11,7 +11,7 @@
         {{-- Top Hero Sub-header Micro-Meta --}}
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6 sm:pb-8 flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.2em] text-[#636778]">
             <span>Penerbit Independen</span>
-            <span class="hidden sm:inline text-[#2B3288]">Ber-ISBN Resmi &bull; WIM Bookstore</span>
+            <span class="hidden sm:inline text-[#2B3288]">Penerbit Resmi &bull; WIM Bookstore</span>
             <span>Indonesia</span>
         </div>
 
@@ -35,7 +35,7 @@
                         <div class="py-2 {{ $col % 2 === 0 ? 'skew-y-2' : '-skew-y-2' }}">
                             @for ($rep = 0; $rep < 8; $rep++)
                                 <p class="mb-2">
-                                    Workshop Indonesia Maju mendampingi penulis dari draf pertama hingga terbit ber-ISBN resmi dan hadir di WIM Bookstore.
+                                    Workshop Indonesia Maju mendampingi penulis dari draf pertama hingga terbit resmi dan hadir di WIM Bookstore.
                                 </p>
                             @endfor
                         </div>
@@ -50,7 +50,7 @@
                         Workshop Indonesia Maju
                     </p>
                     <p class="text-sm sm:text-base text-[#111218]/85 leading-relaxed font-medium mb-7">
-                        Penerbit indie terkemuka yang mendampingi penulis dari draf pertama hingga terbit ber-ISBN dan mejeng di WIM Bookstore.
+                        Penerbit indie terkemuka yang mendampingi penulis dari draf pertama hingga terbit dan mejeng di WIM Bookstore.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
                         <a href="#ajukan-naskah"
@@ -93,7 +93,7 @@
                         </div>
                         <div class="border-l border-[#C9CEDF] pl-4">
                             <p class="font-serif text-3xl sm:text-4xl font-bold text-[#2B3288]">100%</p>
-                            <p class="text-[11px] text-[#636778] mt-1 font-semibold uppercase tracking-wider">Ber-ISBN Legal</p>
+                            <p class="text-[11px] text-[#636778] mt-1 font-semibold uppercase tracking-wider">Terbitan Resmi</p>
                         </div>
                     </div>
                     <p class="text-xs text-[#636778] leading-relaxed">
@@ -201,7 +201,7 @@
                         <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-3">
                             <span class="sm:col-span-4 text-[11px] font-bold uppercase tracking-[0.16em] text-[#111218]">LEGALITAS RESMI</span>
                             <p class="sm:col-span-8 text-sm text-[#636778] leading-relaxed">
-                                Pengurusan ISBN resmi Perpusnas dan pencatatan hak terbit yang aman serta transparan bagi penulis maupun akademisi.
+                                Pencatatan hak terbit dan perjanjian penerbitan yang resmi, aman, serta transparan bagi penulis maupun akademisi.
                             </p>
                         </div>
                     </div>
@@ -235,7 +235,7 @@
                 $services = [
                     ['no' => '01', 'title' => 'Penyuntingan Profesional', 'desc' => 'Editor berpengalaman menyempurnakan EYD, alur, dan keterbacaan naskah tanpa menghilangkan ciri khas penulis.', 'img' => asset('images/wim-service-editing.jpg')],
                     ['no' => '02', 'title' => 'Desain Sampul & Tata Letak', 'desc' => 'Desain sampul eksklusif dan layout isi standar cetak penerbitan nasional.', 'img' => asset('images/wim-service-design.jpg')],
-                    ['no' => '03', 'title' => 'ISBN & Distribusi Nasional', 'desc' => 'Pengurusan ISBN Perpusnas resmi serta distribusi ke WIM Bookstore.', 'img' => asset('images/wim-service-distribution.jpg')],
+                    ['no' => '03', 'title' => 'Distribusi Nasional', 'desc' => 'Distribusi buku secara nasional melalui WIM Bookstore dan jaringan pembaca di seluruh Indonesia.', 'img' => asset('images/wim-service-distribution.jpg')],
                     ['no' => '04', 'title' => 'Royalti Transparan', 'desc' => 'Skema royalti kompetitif 10–15% dan pelaporan penjualan yang jelas.', 'img' => asset('images/wim-service-royalty.jpg')],
                 ];
             @endphp
@@ -282,7 +282,7 @@
                     ['no' => '01', 'title' => 'Kirim Naskah', 'desc' => 'Unggah draf naskah dan sinopsis melalui formulir di bawah.'],
                     ['no' => '02', 'title' => 'Kurasi Redaksi', 'desc' => 'Tim editor menilai kelayakan dan potensi pasar naskah.'],
                     ['no' => '03', 'title' => 'Kontrak & Editing', 'desc' => 'Kesepakatan penerbitan dan penyuntingan naskah.'],
-                    ['no' => '04', 'title' => 'Desain & ISBN', 'desc' => 'Pembuatan cover, layouting halaman, dan pengurusan ISBN.'],
+                    ['no' => '04', 'title' => 'Desain & Layout', 'desc' => 'Pembuatan cover, layouting halaman, dan persiapan cetak final.'],
                     ['no' => '05', 'title' => 'Terbit & Jual', 'desc' => 'Buku dicetak dan tampil di katalog WIM Bookstore.'],
                 ];
             @endphp
